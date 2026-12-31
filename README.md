@@ -85,6 +85,35 @@ The notebook includes:
 - Develop an interactive forecasting dashboard.
 - Introduce automated forecasting performance monitoring.
 
+
+## Data Visualizations
+
+The following visualizations highlight forecasting performance, model comparisons, and enrollment demand patterns across different course categories and learner segments.
+
+### 1. Actual vs Predicted Enrollment Demand
+![Actual vs Predicted](visualizations/actual_vs_predicted.png)
+
+### 2. Model Performance Comparison
+![Model Performance](visualizations/model_performance_comparison.png)
+
+### 3. Forecasting Error Distribution
+![Forecasting Error](visualizations/forecasting_error_heatmap.png)
+
+### 4. Forecasting Performance by Course Category
+![Course Category](visualizations/forecasting_by_course_category.png)
+
+### 5. Forecasting Performance by Learner Type
+![Learner Type](visualizations/forecasting_by_learner_type.png)
+
+### 6. Best Forecasting Model Across Segments
+![Best Forecasting Model](visualizations/Best_Forecasting_Model.png)
+
+### 7. Top 10 Most Difficult Segments
+![Difficult Segments](visualizations/top_10_difficult_segments.png)
+
+### 8. Forecasting Error Map Distribution
+![MAPE Distribution](visualizations/mape_distribution.png)
+
 ## Project Structure
 
 ```text
