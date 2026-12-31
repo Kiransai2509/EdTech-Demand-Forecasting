@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="github-banner.png" alt="EdTech Demand Forecasting Banner" width="100%">
+</p>
+
 # EdTech Demand Forecasting
 
 An end-to-end time-series forecasting project focused on predicting learner enrollment demand across different EdTech course categories and learner segments.
