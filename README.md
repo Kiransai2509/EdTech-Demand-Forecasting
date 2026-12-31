@@ -1,0 +1,105 @@
+# EdTech Demand Forecasting
+
+An end-to-end time-series forecasting project focused on predicting learner enrollment demand across different EdTech course categories and learner segments.
+
+## Project Overview
+
+This project analyzes historical enrollment patterns and evaluates multiple forecasting techniques to estimate future demand across 24 course and learner segments.
+
+The objective is to help EdTech organizations make informed decisions about course planning, resource allocation, and enrollment management.
+
+## Objectives
+
+- Analyze historical enrollment trends.
+- Perform data cleaning and exploratory data analysis.
+- Identify seasonal enrollment patterns.
+- Develop and compare multiple forecasting models.
+- Evaluate model performance using forecasting metrics.
+- Generate future enrollment predictions.
+
+## Dataset
+
+The project uses a synthetic dataset containing 400,000 enrollment records across:
+
+- 8 course categories
+- 3 learner types
+- 24 unique forecasting segments
+- 104 weeks of historical enrollment data
+
+**Note:** The dataset is synthetically generated for educational and analytical purposes.
+
+## Forecasting Models
+
+Three forecasting approaches were implemented and evaluated:
+
+1. **Seasonal Naive:** Uses historical seasonal patterns as a forecasting baseline.
+2. **SARIMA:** Captures seasonal and non-seasonal time-series patterns.
+3. **Exponential Smoothing (ETS):** Models trends and seasonal components using exponential smoothing.
+
+## Model Evaluation
+
+Mean Absolute Percentage Error (MAPE) was used to compare forecasting performance.
+
+| Model | Average MAPE |
+|---|---:|
+| Seasonal Naive | 13.57% |
+| SARIMA | 18.31% |
+| ETS | 30.01% |
+
+### Key Findings
+
+- Seasonal Naive achieved the best overall performance.
+- Seasonal Naive performed best in 15 out of 24 segments.
+- SARIMA performed best in the remaining 9 segments.
+- ETS did not outperform the other approaches in any segment.
+- A segment-specific model selection strategy can improve forecasting decisions.
+
+## Visualizations
+
+The notebook includes:
+- Forecasting model performance comparison.
+- Distribution of forecasting errors.
+- Segment-wise forecasting performance.
+- Course-category comparisons.
+- Learner-type comparisons.
+- Actual vs. predicted enrollment demand.
+- Future enrollment forecasts.
+
+## Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Statsmodels
+- Google Colab
+- Jupyter Notebook
+
+## Future Improvements
+
+- Incorporate external variables such as marketing campaigns and course pricing.
+- Experiment with Prophet, XGBoost, and LightGBM.
+- Explore LSTM and GRU architectures.
+- Implement automated hyperparameter optimization.
+- Develop an interactive forecasting dashboard.
+- Introduce automated forecasting performance monitoring.
+
+## Project Structure
+
+```text
+edtech-demand-forecasting/
+│
+├── EdTech_Demand_Forecasting.ipynb
+└── README.md
+```
+
+## Conclusion
+
+This project demonstrates how time-series forecasting techniques can support data-driven enrollment planning in the EdTech industry. The findings highlight that simpler forecasting methods can outperform more complex statistical approaches when recurring seasonal patterns are present.
+
+---
+
+**Author:** Kiransai Gorrela
+
+**GitHub:** [Kiransai2509](https://github.com/Kiransai2509)
