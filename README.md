@@ -93,7 +93,17 @@ EdTech-Demand-Forecasting/
 ├── EdTech_Demand_Forecasting.ipynb
 ├── README.md
 ├── requirements.txt
-└── .gitignore
+├── .gitignore
+│
+└── visualizations/
+    ├── actual_vs_predicted.png
+    ├── forecasting_error_heatmap.png
+    ├── forecasting_by_course_category.png
+    ├── forecasting_by_learner_type.png
+    ├── Best_Forecasting_Model.png
+    ├── model_performance_comparison.png
+    ├── mape_distribution.png
+    └── top_10_difficult_segments.png
 ```
 
 ## Conclusion
