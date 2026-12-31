@@ -88,10 +88,12 @@ The notebook includes:
 ## Project Structure
 
 ```text
-edtech-demand-forecasting/
+EdTech-Demand-Forecasting/
 │
 ├── EdTech_Demand_Forecasting.ipynb
-└── README.md
+├── README.md
+├── requirements.txt
+└── .gitignore
 ```
 
 ## Conclusion
